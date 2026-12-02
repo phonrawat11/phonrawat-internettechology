@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+echo 'Phonrawat Srisopha<br>6830202264<br>year20<br>Major: Technology and Digital';
+?>
+
+</body>
+</html>
