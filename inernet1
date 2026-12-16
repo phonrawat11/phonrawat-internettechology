@@ -1,10 +1,9 @@
-<!DOCTYPE html>
-<html>
-<body>
+  <?php
+$birthYear = 2006;
+$currentYear = (int) date('Y'); 
+$age = $currentYear - $birthYear;
 
-<?php
-echo 'Phonrawat Srisopha<br>6830202264<br>year20<br>Major: Technology and Digital';
+echo 'Phonrawat Srisopha<br>6830202264<br>Major: Technology and Digital';
+echo "<br>birthday in (" . $birthYear . " / พ.ศ. " . ($birthYear + 543) . ")";
+echo "<br>age  ". $age . " ";
 ?>
-
-</body>
-</html>
